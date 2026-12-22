@@ -2,7 +2,7 @@
 
 Devoir du Master IA (cohorte de mars) · Marrion Ndala
 
-> Vidéo de présentation : **[COLLER ICI LE LIEN DE LA VIDÉO]**
+> **Vidéo de présentation :** [regarder la vidéo (Google Vids)](https://docs.google.com/videos/d/1-JyAR_KiJiz5NibbI6QQOdeQN9w1Fz7mQLqYJ9yRods/play?usp=sharing)
 
 ## 1. Objectif
 
