@@ -1,0 +1,5 @@
+experiment,family,optimizer,lr_init,weight_decay,scheduler,batch_size,image_size,max_epochs,epochs_run,trainable_params,best_epoch,best_val_f1_macro,train_time_min,hardware
+A1,CNN de zéro,SGD,0.05,0.0005,cosine,64,160,10,10,1175786,10,0.7324,16.4,Tesla T4
+A2,CNN de zéro,Adam,0.001,1e-05,cosine,64,160,10,10,1175786,10,0.7339,15.98,Tesla T4
+B1,Transfert ResNet-18,SGD,0.01,0.0005,cosine,64,160,10,10,8398858,10,0.9687,15.34,Tesla T4
+B2,Transfert ResNet-18,Adam,0.0001,1e-05,cosine,64,160,10,10,8398858,10,0.9647,15.34,Tesla T4

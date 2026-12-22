@@ -1,0 +1,42 @@
+{
+  "experiments": [
+    {
+      "name": "A1",
+      "family": "A",
+      "family_label": "CNN de z\u00e9ro",
+      "optimizer": "SGD",
+      "lr": 0.05,
+      "weight_decay": 0.0005
+    },
+    {
+      "name": "A2",
+      "family": "A",
+      "family_label": "CNN de z\u00e9ro",
+      "optimizer": "Adam",
+      "lr": 0.001,
+      "weight_decay": 1e-05
+    },
+    {
+      "name": "B1",
+      "family": "B",
+      "family_label": "Transfert ResNet-18",
+      "optimizer": "SGD",
+      "lr": 0.01,
+      "weight_decay": 0.0005
+    },
+    {
+      "name": "B2",
+      "family": "B",
+      "family_label": "Transfert ResNet-18",
+      "optimizer": "Adam",
+      "lr": 0.0001,
+      "weight_decay": 1e-05
+    }
+  ],
+  "image_size": 160,
+  "batch_size": 64,
+  "max_epochs": 10,
+  "patience": 3,
+  "seed": 42,
+  "amp": true
+}
