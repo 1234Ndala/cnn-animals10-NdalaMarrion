@@ -1,6 +1,6 @@
 # CNN entraîné de zéro vs transfert d'apprentissage — Animals-10
 
-Devoir du Master IA (cohorte de mars) · Marrion Ndala
+Devoir du Master IA (cohorte de mars) · William Ndala
 
 ## 1. Objectif
 
@@ -187,7 +187,7 @@ Les scores de test sont très proches de ceux de validation : A2 passe de 0,734 
 ## Structure du dépôt
 
 ```text
-cnn-animals10-NdalaMarrion/
+cnn-animals10-NdalaWilliam/
 ├── notebook.ipynb
 ├── README.md
 ├── requirements.txt
